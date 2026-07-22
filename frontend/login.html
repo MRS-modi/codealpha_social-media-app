@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SocialPulse - Login</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+
+  <div class="auth-wrapper">
+    <div class="auth-card-box">
+      <div class="auth-header-icon">🚀</div>
+      <h2 class="auth-title" id="auth-title">Welcome Back</h2>
+      <p class="auth-sub" id="auth-subtitle">Enter your credentials to access SocialPulse</p>
+      
+      <!-- Login Form -->
+      <form id="login-form">
+        <div class="field-group">
+          <label>Email Address</label>
+          <input type="email" id="login-email" placeholder="name@example.com" required />
+        </div>
+        <div class="field-group">
+          <label>Password</label>
+          <input type="password" id="login-password" placeholder="••••••••" required />
+        </div>
+        <button type="submit" class="glow-auth-btn">
+          Sign In <i class="ri-arrow-right-line"></i>
+        </button>
+        <p class="switch-text">Don't have an account? <a href="#" id="show-register">Create One</a></p>
+      </form>
+
+      <!-- Register Form -->
+      <form id="register-form" style="display: none;">
+        <div class="field-group">
+          <label>Username</label>
+          <input type="text" id="reg-username" placeholder="johndoe" required />
+        </div>
+        <div class="field-group">
+          <label>Email Address</label>
+          <input type="email" id="reg-email" placeholder="name@example.com" required />
+        </div>
+        <div class="field-group">
+          <label>Password</label>
+          <input type="password" id="reg-password" placeholder="••••••••" required />
+        </div>
+        <button type="submit" class="glow-auth-btn">
+          Create Account <i class="ri-user-add-line"></i>
+        </button>
+        <p class="switch-text">Already have an account? <a href="#" id="show-login">Sign In</a></p>
+      </form>
+
+      <div id="auth-error" style="color: #f87171; font-size: 0.85rem; margin-top: 14px;"></div>
+    </div>
+  </div>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>
